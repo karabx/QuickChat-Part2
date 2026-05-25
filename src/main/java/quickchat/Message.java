@@ -80,7 +80,7 @@ public class Message {
         }
         StringBuilder sb = new StringBuilder();
         for (Message m : messageList) {
-            if (m.getStatus().equals("Sent")) {
+            if ("Sent".equals(m.getStatus())) {
                 sb.append("Message ID   : ").append(m.getMessageID()).append("\n");
                 sb.append("Message Hash : ").append(m.getMessageHash()).append("\n");
                 sb.append("Recipient    : ").append(m.getRecipient()).append("\n");
