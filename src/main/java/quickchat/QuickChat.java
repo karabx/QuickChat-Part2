@@ -62,8 +62,9 @@ public class QuickChat {
                     System.out.println("Coming Soon.");
                     break;
                 case "3":
-                    System.out.println("Total messages sent: " + Message.returnTotalMessages());
-                    running = false;
+                    System.out.println("Thank you for using QuickChat!");
+System.out.println("Total messages sent: " + Message.returnTotalMessages());
+    running = false;
                     break;
                 default:
                     System.out.println("Invalid option. Please choose 1, 2, or 3.");
