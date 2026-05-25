@@ -125,7 +125,7 @@ public class QuickChat {
             System.out.println(msg.SentMessage(sendChoice));
         }
 
-        System.out.println("\n=== Sent Messages ===");
+        System.out.println("=== All Sent Messages ===");
         System.out.println(Message.printMessages());
         System.out.println("Total messages sent: " + Message.returnTotalMessages());
     }
