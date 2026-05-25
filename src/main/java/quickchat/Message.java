@@ -127,7 +127,7 @@ public class Message {
 
     private static String generateMessageID() {
         Random rand = new Random();
-        long id = (long)(rand.nextDouble() * 9_000_000_000L) + 1_000_000_000L;
+    long id = (long)(rand.nextDouble() * 9000000000L) + 1000000000L;
         return String.valueOf(id);
     }
 
