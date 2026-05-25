@@ -72,6 +72,7 @@ public class MessageTest {
         assertFalse(id.isEmpty());
         assertTrue(msg.checkMessageID());
         System.out.println("Message ID generated: " + id);
+        assertTrue(id.length() == 10, "Message ID should be exactly 10 digits");
     }
 
     @Test
